@@ -1,0 +1,17 @@
+body {
+    background: black;
+    color: rgb(189, 189, 189);
+}
+
+#images img {
+    width: 100%;
+    filter: grayscale(100%);
+}
+
+
+
+h1{
+    color:rgb(189, 189, 189);
+        text-align:center;
+}
+

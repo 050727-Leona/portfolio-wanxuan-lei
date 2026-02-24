@@ -1,0 +1,9 @@
+.click-img {
+  width: 200px;
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.click-img:hover {
+  transform: scale(1.05);
+}
